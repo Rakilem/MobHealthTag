@@ -1,0 +1,6 @@
+name: MobHealthTag
+main: com.rakilem.MobHealthTag
+version: 1.0.0
+api: ["1.0.14"]
+author: Rakilem
+description: Shows mobs' health and name above their heads (hostile and passive only)
